@@ -22,8 +22,8 @@ I use guided labs, study notes, and hands-on exercises to understand how systems
 ## 🎯 Current Roadmap
 
 - ✅ **TryHackMe Pre Security** — path completed
-- 🟡 **TryHackMe Cyber Security 101** — in progress (29% at last update)
-- ⏭️ **TryHackMe SOC Level 1** — next focus (1% at last update)
+- 🟡 **TryHackMe Cyber Security 101** — in progress (33% on 18 Dec 2026)
+- ⏭️ **TryHackMe SOC Level 1** — not started yet (confirmed 18 Dec 2026)
 - 🔭 **Long-term interests** — penetration testing, security architecture, and security leadership
 
 *Learning-path percentages reflect the screenshots I last shared and may change as I progress.*
